@@ -1,4 +1,4 @@
 export const environment = {
     production: false,
-    apiUrl: 'https://api.cuddlemind.com/v1'
+    apiUrl: 'https://staging.cuddlemind.com/v1'
 };
